@@ -17,3 +17,10 @@ The project description covers account access, posts, responsive layouts, and co
 ## Reproducibility
 
 Add the frontend/backend source, environment-variable example, database setup, and deployment instructions. Do not commit credentials or real user data. Until source is included, use the linked hosted experience only as a visual reference.
+
+## Architecture
+
+
+![code-alpha-social-media-platform architecture map](docs/images/code-alpha-social-media-platform-architecture.png)
+
+[Architecture notes](docs/architecture.md) · [Editable SVG](docs/images/code-alpha-social-media-platform-architecture.svg)
