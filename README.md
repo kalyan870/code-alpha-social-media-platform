@@ -6,6 +6,12 @@
 
 The original repository description lists a [hosted demo](https://ca-social.vercel.app/); hosting status may change. This repo contains project media and a summary, but not the application's source code or setup files.
 
+## Live preview
+
+![Live screenshot of CodeAlpha Social Media Platform — Project Showcase](docs/screenshots/live-preview.png)
+
+[Open the live app →](https://ca-social.vercel.app/)
+
 ## Project brief
 
 The project description covers account access, posts, responsive layouts, and community interaction. These are project goals taken from the original description; the implementation cannot be inspected or rebuilt from this repository.
